@@ -15,69 +15,71 @@
     <h1>ENERGI SUMATERA</h1>
     <p>Kenali sumber energi yang menerangi kehidupan kita.</p>
 
-   
-<div class="energy-list">
+    <section class="chart-section">
+      <h2>Seberapa besar listrik yang dihasilkan?</h2>
+      <p>PLTMh Batu Sanggan, Riau</p>
 
-  <div class="energy-card" onclick="showInfo('PLTU')">
-    <span>01</span>
-    <h2>PLTU</h2><div class="energy-icon">🏭</div>
-    <p>Energi batu bara</p>
-    <small>KLIK UNTUK MENJELAJAHI ↗</small>
+      <div class="chart-item">
+        <div class="chart-label">
+          <span>Kapasitas terpasang</span>
+          <strong>30 kW</strong>
+        </div>
+        <div class="chart-bar">
+          <div class="bar installed"></div>
+        </div>
+      </div>
+
+      <div class="chart-item">
+        <div class="chart-label">
+          <span>Daya yang biasanya dihasilkan</span>
+          <strong>17–25 kW</strong>
+        </div>
+        <div class="chart-bar">
+          <div class="bar actual"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="energy-list">
+
+      <div class="energy-card" onclick="showInfo('PLTU')">
+        <span>01</span>
+        <h2>PLTU</h2>
+        <div class="energy-icon">🏭</div>
+        <p>Energi batu bara</p>
+        <small>KLIK UNTUK MENJELAJAHI ↗</small>
+      </div>
+
+      <div class="energy-card" onclick="showInfo('PLTA')">
+        <span>02</span>
+        <h2>PLTA</h2>
+        <div class="energy-icon">🌊</div>
+        <p>Energi air</p>
+        <small>KLIK UNTUK MENJELAJAHI ↗</small>
+      </div>
+
+      <div class="energy-card" onclick="showInfo('PLTMh')">
+        <span>03</span>
+        <h2>PLTMh</h2>
+        <div class="energy-icon">💧</div>
+        <p>Energi mikrohidro</p>
+        <small>KLIK UNTUK MENJELAJAHI ↗</small>
+      </div>
+
+    </div>
+
+    <div id="information" class="modal">
+      <div class="modal-content">
+
+        <button class="close-button" onclick="closeInfo()">
+          ×
+        </button>
+
+        <div id="info-content"></div>
+
+      </div>
+    </div>
+
   </div>
-
-  <div class="energy-card" onclick="showInfo('PLTA')">
-    <span>02</span>
-    <h2>PLTA</h2><div class="energy-icon">🌊</div>
-    <p>Energi air</p>
-    <small>KLIK UNTUK MENJELAJAHI ↗</small>
-  </div>
-
-  <div class="energy-card" onclick="showInfo('PLTMh')">
-    <span>03</span>
-    <div class="energy-icon">💧</div>
-<h2>PLTMh</h2>
-    <p>Energi mikrohidro</p>
-    <small>KLIK UNTUK MENJELAJAHI ↗</small>
-  </div>
-
-</div>
-<div id="information" class="modal">
-  <div class="modal-content">
-
-    <button
-      class="close-button"
-      onclick="closeInfo()">
-      ×
-    </button>
-
-    <div id="info-content"></div>
-
-  </div>
-</div>
 </body>
 </html>
-
-<section class="chart-section">
-  <h2>Seberapa besar listrik yang dihasilkan?</h2>
-  <p>PLTMh Batu Sanggan, Riau</p>
-
-  <div class="chart-item">
-    <div class="chart-label">
-      <span>Kapasitas terpasang</span>
-      <strong>30 kW</strong>
-    </div>
-    <div class="chart-bar">
-      <div class="bar installed"></div>
-    </div>
-  </div>
-
-  <div class="chart-item">
-    <div class="chart-label">
-      <span>Daya yang biasanya dihasilkan</span>
-      <strong>17–25 kW</strong>
-    </div>
-    <div class="chart-bar">
-      <div class="bar actual"></div>
-    </div>
-  </div>
-</section>
